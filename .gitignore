@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+build/
+.wrangler/
+.dev.vars
+.env
+.env.*
+*.blend1
+.DS_Store
+Thumbs.db
